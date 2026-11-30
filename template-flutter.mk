@@ -1,3 +1,14 @@
+#==============================================================================
+# File:        template-flutter.mk (copy into a Flutter project as `Makefile`)
+# Version:     1.1.0
+# Updated:     2026-11-30
+# Source:      https://github.com/san-ye-zi/makefiles/blob/main/template-flutter.mk
+#
+# Project-owned once copied: edit the secrets, dart-defines and
+# project-specific targets freely. The shared .mk files it downloads into
+# .make/ are managed by the makefiles repo and must not be edited there.
+#==============================================================================
+
 .PHONY: help update-makefiles
 .DEFAULT_GOAL := help
 
@@ -20,11 +31,12 @@ endif
 # Configuration
 #==============================================================================
 
-MAKEFILES_REPO    := https://raw.githubusercontent.com/san-ye-zi/makefiles/v1.0.0
+MAKEFILES_REPO    := https://raw.githubusercontent.com/san-ye-zi/makefiles/main
 MAKEFILES_DIR     := .make
 
 # Use relative paths from the repo root
 REMOTE_RESOURCES  := \
+  CLAUDE.md \
   config.mk \
 	help.mk \
 	flutter/secret.mk \

@@ -1,5 +1,13 @@
 #==============================================================================
-# Fastlane Makefile for iOS and Android deployment
+# File:        flutter/fastlane.mk
+# Version:     1.1.0
+# Updated:     2026-07-04
+# Description: Fastlane deploy targets for iOS and Android
+# Requires:    config.mk; ios/ and android/ fastlane setup with Bundler
+# Source:      https://github.com/san-ye-zi/makefiles/blob/main/flutter/fastlane.mk
+#
+# Managed file: do not edit it inside a project's .make/ directory. Change it in
+# the makefiles repo, then run `make update-makefiles` (see CLAUDE.md).
 #==============================================================================
 
 .PHONY: fastlane-install ios-beta ios-release ios-bump-build ios-bump-version ios-promote ios-metadata ios-screenshots ios-screenshots-iphone ios-screenshots-ipad ios-sync-certs ios-generate-certs android-beta android-release android-promote

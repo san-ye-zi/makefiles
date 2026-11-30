@@ -1,5 +1,13 @@
 #==============================================================================
-# Help & Custom Targets
+# File:        help.mk
+# Version:     1.0.0
+# Updated:     2026-01-16
+# Description: help, help-verbose and welcome targets
+# Requires:    config.mk
+# Source:      https://github.com/san-ye-zi/makefiles/blob/main/help.mk
+#
+# Managed file: do not edit it inside a project's .make/ directory. Change it in
+# the makefiles repo, then run `make update-makefiles` (see CLAUDE.md).
 #==============================================================================
 
 help: ## Show this help message

@@ -1,5 +1,13 @@
 #==============================================================================
-# Localization Targets
+# File:        flutter/l10n.mk
+# Version:     1.0.0
+# Updated:     2026-01-14
+# Description: Localization (ARB) targets
+# Requires:    config.mk; flutter/scripts/sort_arb.py
+# Source:      https://github.com/san-ye-zi/makefiles/blob/main/flutter/l10n.mk
+#
+# Managed file: do not edit it inside a project's .make/ directory. Change it in
+# the makefiles repo, then run `make update-makefiles` (see CLAUDE.md).
 #==============================================================================
 
 .PHONY: gen-l10n l10n-sort l10n-check l10n-unused l10n-missing l10n-validate l10n-sync

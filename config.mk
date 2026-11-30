@@ -1,11 +1,28 @@
 #==============================================================================
-# Configuration Variables
+# File:        config.mk
+# Version:     1.1.0
+# Updated:     2026-11-30
+# Description: Default tool paths, directories and settings (FVM-aware)
+# Requires:    none (included first)
+# Source:      https://github.com/san-ye-zi/makefiles/blob/main/config.mk
+#
+# Managed file: do not edit it inside a project's .make/ directory. Change it in
+# the makefiles repo, then run `make update-makefiles` (see CLAUDE.md).
 #==============================================================================
 
 # Tools
-FLUTTER := flutter
-DART := dart
-PYTHON := python3
+# A project can override these by setting them in its Makefile before the
+# includes. Otherwise, if the project uses FVM (.fvm/flutter_sdk exists), pin to
+# that SDK instead of whatever `flutter` is on PATH: terminals opened before a
+# version bump keep the old SDK on PATH.
+FVM_SDK_BIN := .fvm/flutter_sdk/bin
+ifneq ($(wildcard $(FVM_SDK_BIN)/flutter),)
+  FLUTTER ?= $(FVM_SDK_BIN)/flutter
+  DART ?= $(FVM_SDK_BIN)/dart
+endif
+FLUTTER ?= flutter
+DART ?= dart
+PYTHON ?= python3
 
 # Directories
 LIB_DIR := lib

@@ -1,5 +1,13 @@
 #==============================================================================
-# Build Targets
+# File:        flutter/build.mk
+# Version:     1.0.0
+# Updated:     2026-02-21
+# Description: Build APK, App Bundle and iOS for dev, staging and prod
+# Requires:    config.mk; project defines *_DEFINES and SECRETS_DEFINES
+# Source:      https://github.com/san-ye-zi/makefiles/blob/main/flutter/build.mk
+#
+# Managed file: do not edit it inside a project's .make/ directory. Change it in
+# the makefiles repo, then run `make update-makefiles` (see CLAUDE.md).
 #==============================================================================
 
 # Check which tools are available
